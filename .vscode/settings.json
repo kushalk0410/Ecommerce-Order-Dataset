@@ -1,0 +1,11 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "EcommerceDB",
+            "database": "${workspaceFolder:Ecommerce Order Dataset}/test/ecommerce.db"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
